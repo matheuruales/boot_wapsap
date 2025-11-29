@@ -1,0 +1,19 @@
+{
+  "data": {
+    "urgencia": "baja",
+    "lead_score": "C",
+    "nombre": "mi nombre es sebastian",
+    "zona": "ciudad de pasto",
+    "tipo_propiedad": "una casa",
+    "presupuesto": "3000000"
+  },
+  "state": {
+    "greeted": true,
+    "awaitingKey": null,
+    "lastQuestion": null
+  },
+  "catalog": {
+    "items": [],
+    "timestamp": 0
+  }
+}

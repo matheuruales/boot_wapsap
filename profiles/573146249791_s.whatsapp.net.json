@@ -1,0 +1,33 @@
+{
+  "data": {
+    "presupuesto": 800000,
+    "zona": "zona estudiantes",
+    "urgencia": "baja",
+    "intencion_real": "Interesado en comprar",
+    "lead_score": "C",
+    "nombre": "matheu",
+    "tipo_propiedad": "apartamento"
+  },
+  "state": {
+    "greeted": true,
+    "awaitingKey": null,
+    "lastQuestion": null
+  },
+  "catalog": {
+    "items": [],
+    "timestamp": 0
+  },
+  "nombre": null,
+  "last_result": {
+    "lead_id": 8,
+    "lead_score": "C",
+    "is_interested": false,
+    "interest_level": "LOW",
+    "presupuesto": null,
+    "zona": null,
+    "tipo_propiedad": null,
+    "urgencia": "baja",
+    "intencion_real": "Curiosidad general",
+    "razonamiento": "El mensaje es muy vago y no proporciona información relevante"
+  }
+}

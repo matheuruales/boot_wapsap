@@ -1,0 +1,20 @@
+{
+  "data": {
+    "presupuesto": 5000000,
+    "zona": "centro de la ciudad",
+    "urgencia": "alta",
+    "intencion_real": "Quiere arrendar pronto",
+    "lead_score": "A",
+    "nombre": "Mi nombre es Jonny Bravo",
+    "tipo_propiedad": "Apartamento con 2 habitaciones mínimo, una cocina y un baño"
+  },
+  "state": {
+    "greeted": true,
+    "awaitingKey": null,
+    "lastQuestion": null
+  },
+  "catalog": {
+    "items": [],
+    "timestamp": 0
+  }
+}

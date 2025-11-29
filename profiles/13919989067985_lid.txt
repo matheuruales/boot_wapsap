@@ -1,0 +1,28 @@
+{
+  "data": {
+    "email": "karkat@prueba.com",
+    "password": "Jwbdbdd",
+    "edad": "10",
+    "estado_civil": "Casado",
+    "hijos": "Si",
+    "mascotas": "Si 30",
+    "estrato": "9",
+    "ingresos": "10000000000000",
+    "trabajo": "Vendo drogas duras",
+    "tipo_propiedad": "Casa",
+    "habitaciones": "90",
+    "parqueadero": "Si",
+    "proposito": "Vivir",
+    "presupuesto": "4000000000000000000000000",
+    "compra_anterior": "Si",
+    "ultima_compra": "10009",
+    "canal_contacto": "Llamada",
+    "visitas": "Si",
+    "rapidez_respuesta": "Si",
+    "interaccion": "Si",
+    "campania": "Si",
+    "fuente": "Si",
+    "canal_inicial": "Su"
+  },
+  "completed": true
+}
